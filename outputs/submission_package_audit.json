@@ -1,0 +1,408 @@
+{
+  "failures": 0,
+  "generated_at_utc": "2026-06-23T09:21:13.954923+00:00",
+  "items": [
+    {
+      "detail": "Found outputs/manuscript_draft_ieee.tex",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/references.bib",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/claim_verification_report.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/manuscript_preflight_report.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/manuscript_preflight_report.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/evidence_manifest.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/software_environment_report.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/software_environment_report.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/data_provenance_report.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/data_provenance_report.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/paper_artifacts_summary.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/dataset_composition.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/domain_label_composition.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/runtime_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/bawe_model_comparison.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/domain_shift_word_logreg_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/within_dataset_calibrated_metrics.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/domain_shift_calibrated_metrics.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/cross_dataset_calibrated_metrics.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/calibration_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/calibration_effect.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/bawe_word_logreg_abstention.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/mixed_contribution_word_logreg_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/mixed_contribution_uncertainty.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/mixed_contribution_uncertainty_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/slice_risk_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/abstention_operating_points.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/trivial_baseline_comparison.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/base_rate_sensitivity.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/base_rate_sensitivity_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/distilbert_colab_metrics.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/distilbert_colab_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/distilbert_colab_summary_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/distilbert_import_manifest.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/confounder_baseline_comparison.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/confounder_baseline_comparison_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/within_seed_stability.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/within_seed_stability_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/slice_risk_summary.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/abstention_operating_points.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/trivial_baseline_comparison.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/base_rate_sensitivity.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/distilbert_colab_summary.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/confounder_baseline_audit.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/faculty_reviewer_handoff_brief.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/within_seed_stability.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/negative_control_label_shuffle.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/mixed_contribution_uncertainty.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/negative_control_label_shuffle.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/negative_control_label_shuffle_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/split_leakage_audit.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/split_leakage_audit.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/split_leakage_audit.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/near_duplicate_split_audit.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/near_duplicate_metric_sensitivity.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/lexical_shift_summary.md",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/near_duplicate_split_audit.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/near_duplicate_split_audit.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/near_duplicate_split_top_pairs.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/near_duplicate_metric_sensitivity.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/near_duplicate_metric_sensitivity.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/lexical_shift_summary.csv",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/tables/lexical_shift_summary_metadata.json",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/figures/domain_shift_f1_fpr.png",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/figures/cross_dataset_transfer_f1_fpr.png",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/figures/bawe_abstention_tradeoff.png",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/paper_artifacts/figures/mixed_contribution_ai_probability.png",
+      "name": "required output",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/domain_shift_f1_fpr.png",
+      "name": "figure references",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/bawe_abstention_tradeoff.png",
+      "name": "figure references",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/cross_dataset_transfer_f1_fpr.png",
+      "name": "figure references",
+      "status": "pass"
+    },
+    {
+      "detail": "All 15 cited keys exist",
+      "name": "citation keys",
+      "status": "pass"
+    },
+    {
+      "detail": "No uncited BibTeX entries",
+      "name": "unused bibliography",
+      "status": "pass"
+    },
+    {
+      "detail": "All 18 refs have labels",
+      "name": "latex refs",
+      "status": "pass"
+    },
+    {
+      "detail": "Replace before submission: Author One, Author Two, Faculty Author, University Name, author@example.com",
+      "name": "author placeholders",
+      "status": "warn"
+    },
+    {
+      "detail": "No obvious overclaim phrases found",
+      "name": "overclaim scan",
+      "status": "pass"
+    },
+    {
+      "detail": "Found required deployment, data-use, misconduct, and due-process cautions",
+      "name": "limitations and ethics",
+      "status": "pass"
+    },
+    {
+      "detail": "DistilBERT metrics are backed by imported Colab summary evidence",
+      "name": "transformer claims",
+      "status": "pass"
+    },
+    {
+      "detail": "Claim verification passed for draft",
+      "name": "claim verification",
+      "status": "pass"
+    },
+    {
+      "detail": "Manifest includes draft, references, and claim report",
+      "name": "evidence manifest",
+      "status": "pass"
+    },
+    {
+      "detail": "pdflatex is not available locally; render the PDF in Overleaf/TeX Live",
+      "name": "latex compiler",
+      "status": "warn"
+    }
+  ],
+  "passed": true,
+  "warnings": 2
+}

@@ -1,0 +1,63 @@
+{
+  "feature_sets": {
+    "length_only": [
+      "char_count",
+      "word_count",
+      "sentence_count"
+    ],
+    "style_no_lexical": [
+      "char_count",
+      "word_count",
+      "sentence_count",
+      "avg_word_length",
+      "avg_sentence_length",
+      "type_token_ratio",
+      "punctuation_ratio",
+      "digit_ratio",
+      "uppercase_ratio",
+      "comma_count",
+      "semicolon_count",
+      "question_count",
+      "exclamation_count"
+    ]
+  },
+  "generated_at_utc": "2026-06-23T08:08:03.578087+00:00",
+  "notes": [
+    "Length-only and style-only models use no lexical TF-IDF features.",
+    "Each split is reconstructed from the saved run metadata.",
+    "Probabilities are calibrated on the saved validation split before testing.",
+    "No raw text is written to the output tables."
+  ],
+  "settings": [
+    {
+      "run_dir": "work/results/20260622T100054Z_gede_clear_within_baseline",
+      "setting": "Within-GEDE",
+      "test_rows": 1268,
+      "train_rows": 4118,
+      "validation_rows": 951
+    },
+    {
+      "run_dir": "work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention",
+      "setting": "Held-out BAWE",
+      "test_rows": 3053,
+      "train_rows": 2791,
+      "validation_rows": 493
+    },
+    {
+      "run_dir": "work/results/20260622T103321Z_cross_train_gede_test_hc3",
+      "setting": "GEDE -> HC3",
+      "test_rows": 79330,
+      "train_rows": 5386,
+      "validation_rows": 951
+    },
+    {
+      "run_dir": "work/results/20260622T103532Z_cross_train_hc3_test_gede",
+      "setting": "HC3 -> GEDE",
+      "test_rows": 6337,
+      "train_rows": 67430,
+      "validation_rows": 11900
+    }
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/confounder_baseline_comparison.csv",
+  "summary_markdown": "outputs/confounder_baseline_audit.md"
+}

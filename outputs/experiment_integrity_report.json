@@ -1,0 +1,1017 @@
+{
+  "checks": [
+    {
+      "category": "dataset validation",
+      "detail": "after dedup empty_text_rows=0",
+      "name": "GEDE clear empty text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "after dedup duplicate_text_hashes=0",
+      "name": "GEDE clear duplicate text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "conflicting_text_hashes_removed=0",
+      "name": "GEDE clear conflicting duplicate labels",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "raw=6340 clean=6337 removed=3",
+      "name": "GEDE clear dedupe row accounting",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "after dedup empty_text_rows=0",
+      "name": "HC3 empty text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "after dedup duplicate_text_hashes=0",
+      "name": "HC3 duplicate text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "conflicting_text_hashes_removed=0",
+      "name": "HC3 conflicting duplicate labels",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "raw=85431 clean=79330 removed=6101",
+      "name": "HC3 dedupe row accounting",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "after dedup empty_text_rows=0",
+      "name": "GEDE+HC3 combined empty text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "after dedup duplicate_text_hashes=0",
+      "name": "GEDE+HC3 combined duplicate text",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "conflicting_text_hashes_removed=0",
+      "name": "GEDE+HC3 combined conflicting duplicate labels",
+      "status": "pass"
+    },
+    {
+      "category": "dataset validation",
+      "detail": "raw=91771 clean=85667 removed=6104",
+      "name": "GEDE+HC3 combined dedupe row accounting",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Within-GEDE split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Within-GEDE source exists",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=8, expected n=1268",
+      "name": "Within-GEDE metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE hybrid_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE hybrid_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE hybrid_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Within-GEDE seed 7 split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Within-GEDE seed 7 source exists",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=2, expected n=1268",
+      "name": "Within-GEDE seed 7 metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE seed 7 word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE seed 7 word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE seed 7 word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Within-GEDE seed 13 split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Within-GEDE seed 13 source exists",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=2, expected n=1268",
+      "name": "Within-GEDE seed 13 metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE seed 13 word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE seed 13 word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE seed 13 word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Within-GEDE seed 99 split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Within-GEDE seed 99 source exists",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=2, expected n=1268",
+      "name": "Within-GEDE seed 99 metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=1268, test_rows=1268",
+      "name": "Within-GEDE seed 99 word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=1268, rows=1268",
+      "name": "Within-GEDE seed 99 word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Within-GEDE seed 99 word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Held-out BAWE split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Held-out BAWE source exists",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "overlap=[]",
+      "name": "Held-out BAWE train/test domain separation",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=8, expected n=3053",
+      "name": "Held-out BAWE metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=3053, test_rows=3053",
+      "name": "Held-out BAWE word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=3053, rows=3053",
+      "name": "Held-out BAWE word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out BAWE word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=3053, test_rows=3053",
+      "name": "Held-out BAWE char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=3053, rows=3053",
+      "name": "Held-out BAWE char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out BAWE char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=3053, test_rows=3053",
+      "name": "Held-out BAWE hybrid_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=3053, rows=3053",
+      "name": "Held-out BAWE hybrid_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out BAWE hybrid_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=3053, test_rows=3053",
+      "name": "Held-out BAWE nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=3053, rows=3053",
+      "name": "Held-out BAWE nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out BAWE nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Held-out argument-annotated-essays split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Held-out argument-annotated-essays source exists",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "overlap=[]",
+      "name": "Held-out argument-annotated-essays train/test domain separation",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=8, expected n=2719",
+      "name": "Held-out argument-annotated-essays metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=2719, test_rows=2719",
+      "name": "Held-out argument-annotated-essays word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=2719, rows=2719",
+      "name": "Held-out argument-annotated-essays word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out argument-annotated-essays word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=2719, test_rows=2719",
+      "name": "Held-out argument-annotated-essays char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=2719, rows=2719",
+      "name": "Held-out argument-annotated-essays char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out argument-annotated-essays char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=2719, test_rows=2719",
+      "name": "Held-out argument-annotated-essays hybrid_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=2719, rows=2719",
+      "name": "Held-out argument-annotated-essays hybrid_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out argument-annotated-essays hybrid_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=2719, test_rows=2719",
+      "name": "Held-out argument-annotated-essays nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=2719, rows=2719",
+      "name": "Held-out argument-annotated-essays nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out argument-annotated-essays nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=6337, deduplicated_rows=6337",
+      "name": "Held-out persuade split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "Held-out persuade source exists",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "overlap=[]",
+      "name": "Held-out persuade train/test domain separation",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=8, expected n=565",
+      "name": "Held-out persuade metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=565, test_rows=565",
+      "name": "Held-out persuade word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=565, rows=565",
+      "name": "Held-out persuade word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out persuade word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=565, test_rows=565",
+      "name": "Held-out persuade char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=565, rows=565",
+      "name": "Held-out persuade char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out persuade char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=565, test_rows=565",
+      "name": "Held-out persuade hybrid_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=565, rows=565",
+      "name": "Held-out persuade hybrid_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out persuade hybrid_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=565, test_rows=565",
+      "name": "Held-out persuade nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=565, rows=565",
+      "name": "Held-out persuade nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "Held-out persuade nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=85667, deduplicated_rows=85667",
+      "name": "GEDE -> HC3 split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_hc3_combined.csv",
+      "name": "GEDE -> HC3 source exists",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "overlap=[]",
+      "name": "GEDE -> HC3 train/test domain separation",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=6, expected n=79330",
+      "name": "GEDE -> HC3 metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=79330, test_rows=79330",
+      "name": "GEDE -> HC3 word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=79330, rows=79330",
+      "name": "GEDE -> HC3 word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "GEDE -> HC3 word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=79330, test_rows=79330",
+      "name": "GEDE -> HC3 char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=79330, rows=79330",
+      "name": "GEDE -> HC3 char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "GEDE -> HC3 char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=79330, test_rows=79330",
+      "name": "GEDE -> HC3 nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=79330, rows=79330",
+      "name": "GEDE -> HC3 nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "GEDE -> HC3 nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "train+validation+test=85667, deduplicated_rows=85667",
+      "name": "HC3 -> GEDE split rows",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "work/data/processed/gede_hc3_combined.csv",
+      "name": "HC3 -> GEDE source exists",
+      "status": "pass"
+    },
+    {
+      "category": "run metadata",
+      "detail": "overlap=[]",
+      "name": "HC3 -> GEDE train/test domain separation",
+      "status": "pass"
+    },
+    {
+      "category": "metrics",
+      "detail": "metric rows=6, expected n=6337",
+      "name": "HC3 -> GEDE metrics n",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=6337, test_rows=6337",
+      "name": "HC3 -> GEDE word_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=6337, rows=6337",
+      "name": "HC3 -> GEDE word_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "HC3 -> GEDE word_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=6337, test_rows=6337",
+      "name": "HC3 -> GEDE char_logreg row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=6337, rows=6337",
+      "name": "HC3 -> GEDE char_logreg unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "HC3 -> GEDE char_logreg binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "prediction_rows=6337, test_rows=6337",
+      "name": "HC3 -> GEDE nb row count",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "unique_row_ids=6337, rows=6337",
+      "name": "HC3 -> GEDE nb unique row ids",
+      "status": "pass"
+    },
+    {
+      "category": "predictions",
+      "detail": "labels=[np.int64(0), np.int64(1)]",
+      "name": "HC3 -> GEDE nb binary labels",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "work/data/processed/gede_mixed_contribution_holdout.csv",
+      "name": "holdout data exists",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "metadata=7279, csv=7279",
+      "name": "holdout row count",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "score_rows=7279, holdout_rows=7279",
+      "name": "word_logreg score rows",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "prob_calibrated within [0, 1]",
+      "name": "word_logreg probability range",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "score_rows=7279, holdout_rows=7279",
+      "name": "char_logreg score rows",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "prob_calibrated within [0, 1]",
+      "name": "char_logreg probability range",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "score_rows=7279, holdout_rows=7279",
+      "name": "hybrid_logreg score rows",
+      "status": "pass"
+    },
+    {
+      "category": "mixed holdout",
+      "detail": "prob_calibrated within [0, 1]",
+      "name": "hybrid_logreg probability range",
+      "status": "pass"
+    },
+    {
+      "category": "claim verification",
+      "detail": "passed=True",
+      "name": "outputs/claim_verification_report.json",
+      "status": "pass"
+    },
+    {
+      "category": "submission audit",
+      "detail": "passed=True",
+      "name": "outputs/submission_package_audit.json",
+      "status": "pass"
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "GEDE clear",
+      "deduplicated_rows": 6337,
+      "domains_after_dedup": {
+        "BAWE": 3053,
+        "argument-annotated-essays": 2719,
+        "persuade": 565
+      },
+      "duplicate_hashes_after_dedup": 0,
+      "empty_text_rows_after_dedup": 0,
+      "labels_after_dedup": {
+        "0": 913,
+        "1": 5424
+      },
+      "raw_rows": 6340,
+      "rows_removed": 3,
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv"
+    },
+    {
+      "dataset": "HC3",
+      "deduplicated_rows": 79330,
+      "domains_after_dedup": {
+        "finance": 8393,
+        "medicine": 2549,
+        "open_qa": 4689,
+        "reddit_eli5": 62087,
+        "wiki_csai": 1612
+      },
+      "duplicate_hashes_after_dedup": 0,
+      "empty_text_rows_after_dedup": 0,
+      "labels_after_dedup": {
+        "0": 53086,
+        "1": 26244
+      },
+      "raw_rows": 85431,
+      "rows_removed": 6101,
+      "source_path": "work/data/processed/hc3_all_flattened.csv"
+    },
+    {
+      "dataset": "GEDE+HC3 combined",
+      "deduplicated_rows": 85667,
+      "domains_after_dedup": {
+        "GEDE_BAWE": 3053,
+        "GEDE_argument-annotated-essays": 2719,
+        "GEDE_persuade": 565,
+        "HC3_finance": 8393,
+        "HC3_medicine": 2549,
+        "HC3_open_qa": 4689,
+        "HC3_reddit_eli5": 62087,
+        "HC3_wiki_csai": 1612
+      },
+      "duplicate_hashes_after_dedup": 0,
+      "empty_text_rows_after_dedup": 0,
+      "labels_after_dedup": {
+        "0": 53999,
+        "1": 31668
+      },
+      "raw_rows": 91771,
+      "rows_removed": 6104,
+      "source_path": "work/data/processed/gede_hc3_combined.csv"
+    }
+  ],
+  "failures": 0,
+  "generated_at_utc": "2026-06-23T08:26:05.963706+00:00",
+  "notes": [
+    "This report is generated from validation reports, run metadata, metrics, and prediction files.",
+    "It checks traceability and consistency; it does not prove that the topic is novel.",
+    "Smoke-test outputs are not included."
+  ],
+  "passed": true,
+  "runs": [
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "hybrid_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T100054Z_gede_clear_within_baseline",
+      "seed": 42,
+      "setting": "Within-GEDE",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "within",
+      "test_rows": 1268,
+      "train_rows": 4118,
+      "validation_rows": 951
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg"
+      ],
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed7_wordlr_stability",
+      "seed": 7,
+      "setting": "Within-GEDE seed 7",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "within",
+      "test_rows": 1268,
+      "train_rows": 4118,
+      "validation_rows": 951
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg"
+      ],
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed13_wordlr_stability",
+      "seed": 13,
+      "setting": "Within-GEDE seed 13",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "within",
+      "test_rows": 1268,
+      "train_rows": 4118,
+      "validation_rows": 951
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg"
+      ],
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed99_wordlr_stability",
+      "seed": 99,
+      "setting": "Within-GEDE seed 99",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "within",
+      "test_rows": 1268,
+      "train_rows": 4118,
+      "validation_rows": 951
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "hybrid_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention",
+      "seed": 42,
+      "setting": "Held-out BAWE",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "domain-shift",
+      "test_rows": 3053,
+      "train_rows": 2791,
+      "validation_rows": 493
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "hybrid_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T100144Z_gede_domainshift_test_aae",
+      "seed": 42,
+      "setting": "Held-out argument-annotated-essays",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "domain-shift",
+      "test_rows": 2719,
+      "train_rows": 3075,
+      "validation_rows": 543
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 6337,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "hybrid_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T100144Z_gede_domainshift_test_persuade",
+      "seed": 42,
+      "setting": "Held-out persuade",
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "task": "domain-shift",
+      "test_rows": 565,
+      "train_rows": 4906,
+      "validation_rows": 866
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 85667,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T103321Z_cross_train_gede_test_hc3",
+      "seed": 42,
+      "setting": "GEDE -> HC3",
+      "source_path": "work/data/processed/gede_hc3_combined.csv",
+      "task": "domain-shift",
+      "test_rows": 79330,
+      "train_rows": 5386,
+      "validation_rows": 951
+    },
+    {
+      "calibration": "sigmoid",
+      "deduplicated_rows": 85667,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "nb"
+      ],
+      "run_dir": "work/results/20260622T103532Z_cross_train_hc3_test_gede",
+      "seed": 42,
+      "setting": "HC3 -> GEDE",
+      "source_path": "work/data/processed/gede_hc3_combined.csv",
+      "task": "domain-shift",
+      "test_rows": 6337,
+      "train_rows": 67430,
+      "validation_rows": 11900
+    },
+    {
+      "calibration": "sigmoid",
+      "holdout_data": "work/data/processed/gede_mixed_contribution_holdout.csv",
+      "holdout_rows": 7279,
+      "models": [
+        "word_logreg",
+        "char_logreg",
+        "hybrid_logreg"
+      ],
+      "run_dir": "work/results/20260622T100315Z_gede_mixed_holdout_scores",
+      "seed": 42,
+      "setting": "Mixed-contribution holdout",
+      "task": "scoring-only",
+      "train_data": "work/data/processed/gede_clear_human_vs_generated.csv"
+    }
+  ]
+}

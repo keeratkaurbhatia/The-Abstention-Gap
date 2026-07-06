@@ -1,0 +1,23 @@
+{
+  "formula": {
+    "false_discovery_rate": "FP / (TP + FP)",
+    "false_positive_mass": "(1 - prevalence) * false_positive_rate",
+    "negative_predictive_value": "TN / (TN + FN)",
+    "positive_predictive_value": "TP / (TP + FP)",
+    "true_positive_mass": "prevalence * (1 - false_negative_rate)"
+  },
+  "generated_at_utc": "2026-06-23T08:07:03.921057+00:00",
+  "notes": [
+    "These are prevalence projections, not new test-set measurements.",
+    "They use measured FPR/FNR from generated metric tables.",
+    "The audit is intended to show why low-prevalence education settings need FPR control and abstention."
+  ],
+  "prevalences": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/base_rate_sensitivity.csv",
+  "summary_markdown": "outputs/base_rate_sensitivity.md"
+}

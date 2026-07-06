@@ -1,0 +1,14 @@
+{
+  "dataset_sha256": "5b98926c484fff0120541956a31056e9b72236d6f29774ee65edb32d6227fa0b",
+  "expected_dataset_sha256": "5b98926c484fff0120541956a31056e9b72236d6f29774ee65edb32d6227fa0b",
+  "generated_at_utc": "2026-06-23T08:06:53.547067+00:00",
+  "import_manifest": "outputs/paper_artifacts/distilbert_import_manifest.json",
+  "notes": [
+    "Metrics are imported from the real Colab distilbert_outputs.zip.",
+    "Prediction files contain labels, domains, probabilities, and predictions, but no raw text.",
+    "HC3-sample settings are sampled Colab transformer runs and should not be described as full-corpus HC3 transfer."
+  ],
+  "source_csv": "outputs/paper_artifacts/tables/distilbert_colab_metrics.csv",
+  "summary_csv": "outputs/paper_artifacts/tables/distilbert_colab_summary.csv",
+  "summary_markdown": "outputs/distilbert_colab_summary.md"
+}

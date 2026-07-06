@@ -1,0 +1,34 @@
+setting,run_dir,left_partition,right_partition,left_rows,right_rows,overlap_count
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,train,validation,4118,951,0
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,train,test,4118,1268,0
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,validation,test,951,1268,0
+Within-GEDE seed 7,work/results/20260623T050821Z_gede_clear_within_seed7_wordlr_stability,train,validation,4118,951,0
+Within-GEDE seed 7,work/results/20260623T050821Z_gede_clear_within_seed7_wordlr_stability,train,test,4118,1268,0
+Within-GEDE seed 7,work/results/20260623T050821Z_gede_clear_within_seed7_wordlr_stability,validation,test,951,1268,0
+Within-GEDE seed 13,work/results/20260623T050821Z_gede_clear_within_seed13_wordlr_stability,train,validation,4118,951,0
+Within-GEDE seed 13,work/results/20260623T050821Z_gede_clear_within_seed13_wordlr_stability,train,test,4118,1268,0
+Within-GEDE seed 13,work/results/20260623T050821Z_gede_clear_within_seed13_wordlr_stability,validation,test,951,1268,0
+Within-GEDE seed 99,work/results/20260623T050821Z_gede_clear_within_seed99_wordlr_stability,train,validation,4118,951,0
+Within-GEDE seed 99,work/results/20260623T050821Z_gede_clear_within_seed99_wordlr_stability,train,test,4118,1268,0
+Within-GEDE seed 99,work/results/20260623T050821Z_gede_clear_within_seed99_wordlr_stability,validation,test,951,1268,0
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,train,validation,2791,493,0
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,train,test,2791,3053,0
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,validation,test,493,3053,0
+Held-out argument-annotated-essays,work/results/20260622T100144Z_gede_domainshift_test_aae,train,validation,3075,543,0
+Held-out argument-annotated-essays,work/results/20260622T100144Z_gede_domainshift_test_aae,train,test,3075,2719,0
+Held-out argument-annotated-essays,work/results/20260622T100144Z_gede_domainshift_test_aae,validation,test,543,2719,0
+Held-out persuade,work/results/20260622T100144Z_gede_domainshift_test_persuade,train,validation,4906,866,0
+Held-out persuade,work/results/20260622T100144Z_gede_domainshift_test_persuade,train,test,4906,565,0
+Held-out persuade,work/results/20260622T100144Z_gede_domainshift_test_persuade,validation,test,866,565,0
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,train,validation,5386,951,0
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,train,test,5386,79330,0
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,validation,test,951,79330,0
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,train,validation,67430,11900,0
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,train,test,67430,6337,0
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,validation,test,11900,6337,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,train,validation,4118,951,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,train,test,4118,1268,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,train,holdout,4118,7279,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,validation,test,951,1268,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,validation,holdout,951,7279,0
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,test,holdout,1268,7279,0

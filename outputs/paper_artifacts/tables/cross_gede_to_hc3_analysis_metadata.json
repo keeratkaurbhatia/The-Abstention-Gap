@@ -1,0 +1,13 @@
+{
+  "data": "work/data/processed/gede_hc3_combined.csv",
+  "dataset_name": "GEDE-HC3",
+  "n_bootstrap": 200,
+  "outputs": {
+    "bootstrap_ci": "outputs/paper_artifacts/tables/cross_gede_to_hc3_bootstrap_ci.csv",
+    "error_slices": "outputs/paper_artifacts/tables/cross_gede_to_hc3_error_slices.csv"
+  },
+  "prob_col": "prob_calibrated",
+  "run_dir": "work/results/20260622T103321Z_cross_train_gede_test_hc3",
+  "seed": 42,
+  "threshold": 0.5
+}

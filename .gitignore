@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+outputs/colab_package/
+outputs/submission_package/
+outputs/paper_artifacts/distilbert_outputs_extracted/
+work/.matplotlib/
+work/external/
+work/smoke_transformer/
+
+# Real datasets can be large and may have license restrictions.
+work/data/raw/
+work/data/processed/*
+!work/data/processed/smoke_not_for_paper.csv
+
+# Generated experiment outputs.
+work/results/

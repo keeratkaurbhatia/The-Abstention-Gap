@@ -1,0 +1,104 @@
+{
+  "calibration": "sigmoid",
+  "deduplicated_dataset_report": {
+    "domains": {
+      "BAWE": 3053,
+      "argument-annotated-essays": 2719,
+      "persuade": 565
+    },
+    "duplicate_text_hashes": 0,
+    "empty_text_rows": 0,
+    "labels": {
+      "0": 913,
+      "1": 5424
+    },
+    "mean_word_count": 301.06406817105886,
+    "median_word_count": 300.0,
+    "rows": 6337
+  },
+  "deduplication": {
+    "conflicting_text_hashes_removed": 0,
+    "exact_duplicate_rows_removed": 3,
+    "rows_after": 6337,
+    "rows_before": 6340,
+    "rows_removed_total": 3
+  },
+  "generated_at_utc": "2026-06-23T08:08:32.907658+00:00",
+  "label_shuffle_scope": "train and validation labels only; test labels remain true",
+  "label_shuffle_seed": 1042,
+  "models": [
+    "word_logreg",
+    "char_logreg",
+    "hybrid_logreg",
+    "nb"
+  ],
+  "raw_dataset_report": {
+    "domains": {
+      "BAWE": 3053,
+      "argument-annotated-essays": 2722,
+      "persuade": 565
+    },
+    "duplicate_text_hashes": 3,
+    "empty_text_rows": 0,
+    "labels": {
+      "0": 916,
+      "1": 5424
+    },
+    "mean_word_count": 301.04589905362775,
+    "median_word_count": 300.0,
+    "rows": 6340
+  },
+  "sampled_dataset_report": {
+    "domains": {
+      "BAWE": 3053,
+      "argument-annotated-essays": 2722,
+      "persuade": 565
+    },
+    "duplicate_text_hashes": 3,
+    "empty_text_rows": 0,
+    "labels": {
+      "0": 916,
+      "1": 5424
+    },
+    "mean_word_count": 301.04589905362775,
+    "median_word_count": 300.0,
+    "rows": 6340
+  },
+  "seed": 42,
+  "source_path": "work/data/processed/gede_clear_human_vs_generated.csv",
+  "split_report": {
+    "task": "within-dataset",
+    "test_domains": {
+      "BAWE": 609,
+      "argument-annotated-essays": 546,
+      "persuade": 113
+    },
+    "test_label_counts": {
+      "0": 183,
+      "1": 1085
+    },
+    "test_rows": 1268,
+    "train_domains": {
+      "BAWE": 2004,
+      "argument-annotated-essays": 1748,
+      "persuade": 366
+    },
+    "train_label_counts": {
+      "0": 593,
+      "1": 3525
+    },
+    "train_rows": 4118,
+    "validation_domains": {
+      "BAWE": 440,
+      "argument-annotated-essays": 425,
+      "persuade": 86
+    },
+    "validation_label_counts": {
+      "0": 137,
+      "1": 814
+    },
+    "validation_rows": 951
+  },
+  "table_csv": "outputs/paper_artifacts/tables/negative_control_label_shuffle.csv",
+  "task": "within-GEDE shuffled-label negative control"
+}

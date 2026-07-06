@@ -1,0 +1,48 @@
+{
+  "generated_at_utc": "2026-06-23T08:07:03.626423+00:00",
+  "notes": [
+    "Trivial baselines are computed from each saved test prediction file's labels.",
+    "always_human uses probability 0.0; always_ai uses probability 1.0.",
+    "majority_class uses the observed test-set majority class for that setting.",
+    "Primary model rows are copied from generated calibrated-metrics tables."
+  ],
+  "settings": [
+    {
+      "prediction_file": "work/results/20260622T100054Z_gede_clear_within_baseline/predictions_word_logreg.csv",
+      "primary_filter": {
+        "model": "word_logreg"
+      },
+      "primary_table": "outputs/paper_artifacts/tables/within_dataset_calibrated_metrics.csv",
+      "setting": "Within-GEDE"
+    },
+    {
+      "prediction_file": "work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention/predictions_word_logreg.csv",
+      "primary_filter": {
+        "heldout_domain": "BAWE",
+        "model": "word_logreg"
+      },
+      "primary_table": "outputs/paper_artifacts/tables/domain_shift_calibrated_metrics.csv",
+      "setting": "Held-out BAWE"
+    },
+    {
+      "prediction_file": "work/results/20260622T103321Z_cross_train_gede_test_hc3/predictions_word_logreg.csv",
+      "primary_filter": {
+        "model": "word_logreg",
+        "transfer_setting": "GEDE -> HC3"
+      },
+      "primary_table": "outputs/paper_artifacts/tables/cross_dataset_calibrated_metrics.csv",
+      "setting": "GEDE -> HC3"
+    },
+    {
+      "prediction_file": "work/results/20260622T103532Z_cross_train_hc3_test_gede/predictions_nb.csv",
+      "primary_filter": {
+        "model": "nb",
+        "transfer_setting": "HC3 -> GEDE"
+      },
+      "primary_table": "outputs/paper_artifacts/tables/cross_dataset_calibrated_metrics.csv",
+      "setting": "HC3 -> GEDE"
+    }
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/trivial_baseline_comparison.csv",
+  "summary_markdown": "outputs/trivial_baseline_comparison.md"
+}

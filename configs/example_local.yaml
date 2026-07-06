@@ -1,0 +1,27 @@
+name: real_dataset_baseline
+task: within
+seed: 42
+data:
+  path: work/data/processed/your_dataset.csv
+  text_col: text
+  label_col: label
+  domain_col: domain
+models:
+  - word_logreg
+  - char_logreg
+  - hybrid_logreg
+  - nb
+metrics:
+  calibration: sigmoid
+  abstention_thresholds:
+    - 0.50
+    - 0.55
+    - 0.60
+    - 0.65
+    - 0.70
+    - 0.75
+    - 0.80
+    - 0.85
+    - 0.90
+    - 0.95
+

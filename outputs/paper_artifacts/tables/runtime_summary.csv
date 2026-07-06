@@ -1,0 +1,4 @@
+setting,model,model_label,train_rows,validation_rows,test_rows,train_seconds,test_inference_seconds,test_rows_per_second,run_dir
+Within-GEDE,word_logreg,Word TF-IDF LR,4118,951,1268,1.2825742090062704,0.2647109999961685,4790.1296131190375,work/results/20260622T100054Z_gede_clear_within_baseline
+GEDE -> HC3,word_logreg,Word TF-IDF LR,5386,951,79330,1.7818755409971343,7.054997833998641,11244.510893781131,work/results/20260622T103321Z_cross_train_gede_test_hc3
+HC3 -> GEDE,nb,Complement NB,67430,11900,6337,8.348203583009308,1.2519190419989172,5061.828910184019,work/results/20260622T103532Z_cross_train_hc3_test_gede

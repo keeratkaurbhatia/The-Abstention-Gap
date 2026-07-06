@@ -1,0 +1,16 @@
+{
+  "bootstrap_samples": 2000,
+  "ci": "percentile_95",
+  "generated_at_utc": "2026-06-23T08:08:04.864427+00:00",
+  "model": "word_logreg",
+  "notes": [
+    "Mixed-contribution rows are not treated as binary ground truth.",
+    "Intervals summarize uncertainty in score means and predicted-AI shares for the saved holdout scores.",
+    "No raw text is written to these outputs."
+  ],
+  "run_dir": "work/results/20260622T100315Z_gede_mixed_holdout_scores",
+  "scores_path": "work/results/20260622T100315Z_gede_mixed_holdout_scores/holdout_scores_word_logreg.csv",
+  "seed": 42,
+  "summary_csv": "outputs/paper_artifacts/tables/mixed_contribution_uncertainty.csv",
+  "summary_markdown": "outputs/mixed_contribution_uncertainty.md"
+}

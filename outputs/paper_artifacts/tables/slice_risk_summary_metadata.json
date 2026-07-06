@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-06-23T08:07:02.275887+00:00",
+  "metadata_checks": [
+    {
+      "data": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "metadata_path": "outputs/paper_artifacts/tables/domainshift_bawe_analysis_metadata.json",
+      "n_bootstrap": 500,
+      "prob_col": "prob_calibrated",
+      "run_dir": "work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention",
+      "threshold": 0.5
+    },
+    {
+      "data": "work/data/processed/gede_hc3_combined.csv",
+      "metadata_path": "outputs/paper_artifacts/tables/cross_gede_to_hc3_analysis_metadata.json",
+      "n_bootstrap": 200,
+      "prob_col": "prob_calibrated",
+      "run_dir": "work/results/20260622T103321Z_cross_train_gede_test_hc3",
+      "threshold": 0.5
+    },
+    {
+      "data": "work/data/processed/gede_hc3_combined.csv",
+      "metadata_path": "outputs/paper_artifacts/tables/cross_hc3_to_gede_analysis_metadata.json",
+      "n_bootstrap": 200,
+      "prob_col": "prob_calibrated",
+      "run_dir": "work/results/20260622T103532Z_cross_train_hc3_test_gede",
+      "threshold": 0.5
+    }
+  ],
+  "notes": [
+    "Rows are selected from saved prediction-slice analyses.",
+    "This script summarizes actual saved metrics; it does not recompute or invent metrics.",
+    "Use the source tables for the full slice audit."
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/slice_risk_summary.csv",
+  "summary_markdown": "outputs/slice_risk_summary.md"
+}

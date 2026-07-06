@@ -1,0 +1,18 @@
+{
+  "excluded_test_row_counts": {
+    "GEDE -> HC3": 0,
+    "HC3 -> GEDE": 0,
+    "Held-out BAWE": 0,
+    "Within-GEDE": 1
+  },
+  "generated_at_utc": "2026-06-23T08:25:50.167373+00:00",
+  "notes": [
+    "Metrics are recomputed from saved prediction files, not rerun models.",
+    "Only test rows involved in high-similarity train-test or validation-test pairs are excluded.",
+    "If a setting has zero affected test rows, original and sensitivity rows are identical."
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/near_duplicate_metric_sensitivity.csv",
+  "summary_markdown": "outputs/near_duplicate_metric_sensitivity.md",
+  "threshold": 0.95,
+  "top_pairs_source": "outputs/paper_artifacts/tables/near_duplicate_split_top_pairs.csv"
+}

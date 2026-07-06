@@ -1,0 +1,118 @@
+{
+  "failures": 0,
+  "generated_at_utc": "2026-06-23T09:21:02.258069+00:00",
+  "items": [
+    {
+      "detail": "Found outputs/manuscript_draft_ieee.tex",
+      "name": "manuscript exists",
+      "status": "pass"
+    },
+    {
+      "detail": "Found outputs/references.bib",
+      "name": "bibliography exists",
+      "status": "pass"
+    },
+    {
+      "detail": "Found 8 required sections",
+      "name": "required sections",
+      "status": "pass"
+    },
+    {
+      "detail": "Abstract length is 198 words",
+      "name": "abstract",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/domain_shift_f1_fpr.png",
+      "name": "figures exist",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/bawe_abstention_tradeoff.png",
+      "name": "figures exist",
+      "status": "pass"
+    },
+    {
+      "detail": "Found paper_artifacts/figures/cross_dataset_transfer_f1_fpr.png",
+      "name": "figures exist",
+      "status": "pass"
+    },
+    {
+      "detail": "18 tables found",
+      "name": "table count",
+      "status": "pass"
+    },
+    {
+      "detail": "3 figures found",
+      "name": "figure count",
+      "status": "pass"
+    },
+    {
+      "detail": "18 tables may be dense for short IEEE limits",
+      "name": "table volume",
+      "status": "warn"
+    },
+    {
+      "detail": "All 18 refs have labels",
+      "name": "latex references",
+      "status": "pass"
+    },
+    {
+      "detail": "21 unique labels found",
+      "name": "latex labels",
+      "status": "pass"
+    },
+    {
+      "detail": "Found deployment, data, base-rate, and ethics cautions",
+      "name": "required cautions",
+      "status": "pass"
+    },
+    {
+      "detail": "Replace before submission: Author One, Author Two, Faculty Author, University Name, author@example.com",
+      "name": "author placeholders",
+      "status": "warn"
+    },
+    {
+      "detail": "No obvious TODO/pending/stale phrases in manuscript",
+      "name": "stale draft text",
+      "status": "pass"
+    },
+    {
+      "detail": "No obvious overclaim phrases found",
+      "name": "overclaim scan",
+      "status": "pass"
+    },
+    {
+      "detail": "DistilBERT claims have imported Colab evidence files",
+      "name": "transformer evidence",
+      "status": "pass"
+    },
+    {
+      "detail": "15 cited works found",
+      "name": "citation coverage",
+      "status": "pass"
+    },
+    {
+      "detail": "All cited keys exist in references.bib",
+      "name": "citation keys",
+      "status": "pass"
+    },
+    {
+      "detail": "No uncited BibTeX entries",
+      "name": "unused bibliography",
+      "status": "pass"
+    },
+    {
+      "detail": "Claim verification passed (370 checks)",
+      "name": "claim verification",
+      "status": "pass"
+    },
+    {
+      "detail": "pdflatex is not available locally; render final PDF in Overleaf/TeX Live",
+      "name": "local pdf render",
+      "status": "warn"
+    }
+  ],
+  "passed": true,
+  "warnings": 3
+}

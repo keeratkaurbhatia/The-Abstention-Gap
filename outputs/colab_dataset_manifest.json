@@ -1,0 +1,24 @@
+{
+  "bytes": 83303760,
+  "dataset_counts": {
+    "GEDE": 6340,
+    "HC3": 85431
+  },
+  "domain_counts_top10": {
+    "GEDE_BAWE": 3053,
+    "GEDE_argument-annotated-essays": 2722,
+    "GEDE_persuade": 565,
+    "HC3_finance": 8436,
+    "HC3_medicine": 2582,
+    "HC3_open_qa": 4733,
+    "HC3_reddit_eli5": 67996,
+    "HC3_wiki_csai": 1684
+  },
+  "label_counts": {
+    "0": 59462,
+    "1": 32309
+  },
+  "path": "work/data/processed/gede_hc3_combined.csv",
+  "rows": 91771,
+  "sha256": "5b98926c484fff0120541956a31056e9b72236d6f29774ee65edb32d6227fa0b"
+}

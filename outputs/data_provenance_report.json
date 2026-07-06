@@ -1,0 +1,197 @@
+{
+  "checks": [
+    {
+      "detail": "CC BY-NC-SA 4.0",
+      "name": "GEDE source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "NonCommercial",
+      "name": "GEDE source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "Generative Essay Detection in Education",
+      "name": "GEDE source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "CC-BY-SA",
+      "name": "HC3 source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "If the source datasets used in this corpus has a specific license which is stricter",
+      "name": "HC3 source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "HC3-English",
+      "name": "HC3 source phrase",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "GEDE clear empty rows after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "GEDE clear duplicate hashes after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "HC3 empty rows after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "HC3 duplicate hashes after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "GEDE+HC3 combined empty rows after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "0",
+      "name": "GEDE+HC3 combined duplicate hashes after dedup",
+      "status": "pass"
+    },
+    {
+      "detail": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "name": "GEDE clear processed file",
+      "status": "pass"
+    },
+    {
+      "detail": "work/data/processed/gede_mixed_contribution_holdout.csv",
+      "name": "GEDE mixed holdout processed file",
+      "status": "pass"
+    },
+    {
+      "detail": "work/data/processed/hc3_all_flattened.csv",
+      "name": "HC3 flattened processed file",
+      "status": "pass"
+    },
+    {
+      "detail": "work/data/processed/gede_hc3_combined.csv",
+      "name": "GEDE+HC3 combined processed file",
+      "status": "pass"
+    }
+  ],
+  "failures": 0,
+  "generated_at_utc": "2026-06-23T08:26:05.386877+00:00",
+  "passed": true,
+  "processed_files": [
+    {
+      "bytes": 13516349,
+      "csv_rows": 6340,
+      "dataset": "GEDE clear",
+      "path": "work/data/processed/gede_clear_human_vs_generated.csv",
+      "sha256": "8eea911de48398a72f6971c4c5ec22afa6be5023babacf2fc48816250c69b4ee"
+    },
+    {
+      "bytes": 14373643,
+      "csv_rows": 7279,
+      "dataset": "GEDE mixed holdout",
+      "path": "work/data/processed/gede_mixed_contribution_holdout.csv",
+      "sha256": "11e1ccdb8d0207c9b7a8df7f6473b93d36e416beb23aa7f997c461741beb34d9"
+    },
+    {
+      "bytes": 84919752,
+      "csv_rows": 85431,
+      "dataset": "HC3 flattened",
+      "path": "work/data/processed/hc3_all_flattened.csv",
+      "sha256": "2ddff829e991907facc0e9af33fc4d35194c9e2fdbcc78a81fe0a0a1ebd1ca2b"
+    },
+    {
+      "bytes": 83303760,
+      "csv_rows": 91771,
+      "dataset": "GEDE+HC3 combined",
+      "path": "work/data/processed/gede_hc3_combined.csv",
+      "sha256": "5b98926c484fff0120541956a31056e9b72236d6f29774ee65edb32d6227fa0b"
+    }
+  ],
+  "redistribution_policy": [
+    "Raw GEDE, HC3, and combined processed text CSV files are not included in the submission package.",
+    "Evidence tables and figures are derived metrics only.",
+    "HC3 raw data is not redistributed because source licenses vary across splits.",
+    "GEDE is treated as non-commercial/share-alike data according to the local source README.",
+    "The Colab package excludes the combined CSV; the user uploads it separately when running the notebook."
+  ],
+  "source_docs": [
+    {
+      "license_note": "README states CC BY-NC-SA 4.0 / Attribution-NonCommercial-ShareAlike.",
+      "name": "GEDE",
+      "path": "work/external/gede/README.md",
+      "source_url": "https://github.com/mireshghallah/gede",
+      "status": "present"
+    },
+    {
+      "license_note": "README states CC-BY-SA unless a stricter source dataset license applies.",
+      "name": "HC3",
+      "path": "work/external/hc3/README.md",
+      "source_url": "https://github.com/Hello-SimpleAI/chatgpt-comparison-detection",
+      "status": "present"
+    }
+  ],
+  "validations": [
+    {
+      "dataset": "GEDE clear",
+      "deduplicated_rows": 6337,
+      "domains_after_dedup": {
+        "BAWE": 3053,
+        "argument-annotated-essays": 2719,
+        "persuade": 565
+      },
+      "labels_after_dedup": {
+        "0": 913,
+        "1": 5424
+      },
+      "path": "work/results/gede_clear_validation.json",
+      "raw_rows": 6340,
+      "source_path": "work/data/processed/gede_clear_human_vs_generated.csv"
+    },
+    {
+      "dataset": "HC3",
+      "deduplicated_rows": 79330,
+      "domains_after_dedup": {
+        "finance": 8393,
+        "medicine": 2549,
+        "open_qa": 4689,
+        "reddit_eli5": 62087,
+        "wiki_csai": 1612
+      },
+      "labels_after_dedup": {
+        "0": 53086,
+        "1": 26244
+      },
+      "path": "work/results/hc3_validation.json",
+      "raw_rows": 85431,
+      "source_path": "work/data/processed/hc3_all_flattened.csv"
+    },
+    {
+      "dataset": "GEDE+HC3 combined",
+      "deduplicated_rows": 85667,
+      "domains_after_dedup": {
+        "GEDE_BAWE": 3053,
+        "GEDE_argument-annotated-essays": 2719,
+        "GEDE_persuade": 565,
+        "HC3_finance": 8393,
+        "HC3_medicine": 2549,
+        "HC3_open_qa": 4689,
+        "HC3_reddit_eli5": 62087,
+        "HC3_wiki_csai": 1612
+      },
+      "labels_after_dedup": {
+        "0": 53999,
+        "1": 31668
+      },
+      "path": "work/results/gede_hc3_combined_validation.json",
+      "raw_rows": 91771,
+      "source_path": "work/data/processed/gede_hc3_combined.csv"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-06-23T08:26:01.782510+00:00",
+  "js_divergence": "Jensen-Shannon divergence over unigram token distributions, base 2.",
+  "notes": [
+    "This audit uses reconstructed reported splits.",
+    "Vocabulary and divergence metrics are computed from text but outputs contain no raw text.",
+    "High lexical shift supports interpreting transfer results as dataset-shift evidence, not universal detector performance."
+  ],
+  "settings": [
+    [
+      "Within-GEDE",
+      "gede_clear_within_baseline"
+    ],
+    [
+      "Held-out BAWE",
+      "gede_domainshift_test_bawe_extended_abstention"
+    ],
+    [
+      "GEDE -> HC3",
+      "cross_train_gede_test_hc3"
+    ],
+    [
+      "HC3 -> GEDE",
+      "cross_train_hc3_test_gede"
+    ]
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/lexical_shift_summary.csv",
+  "summary_markdown": "outputs/lexical_shift_summary.md",
+  "tokenizer": "lowercase regex [a-z0-9']+"
+}

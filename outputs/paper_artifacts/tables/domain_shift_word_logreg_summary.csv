@@ -1,0 +1,4 @@
+heldout_domain,model,model_label,f1,roc_auc,false_positive_rate,false_negative_rate,run_dir
+BAWE,word_logreg,Word TF-IDF LR,0.975883342680875,0.9963853300869856,0.2847380410022779,0.0015302218821729,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention
+argument-annotated-essays,word_logreg,Word TF-IDF LR,0.9965472593871384,0.9996996802350704,0.012531328320802,0.0047413793103448,work/results/20260622T100144Z_gede_domainshift_test_aae
+persuade,word_logreg,Word TF-IDF LR,0.9759665621734588,0.9989387755102042,0.0,0.046938775510204,work/results/20260622T100144Z_gede_domainshift_test_persuade

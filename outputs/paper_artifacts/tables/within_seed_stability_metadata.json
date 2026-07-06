@@ -1,0 +1,168 @@
+{
+  "generated_at_utc": "2026-06-23T08:08:05.115940+00:00",
+  "notes": [
+    "This summarizes actual saved within-GEDE word-logistic-regression runs.",
+    "It does not rerun experiments or invent metrics.",
+    "The seed 42 row is the primary manuscript run; seeds 7, 13, and 99 are additional stability runs."
+  ],
+  "per_seed_csv": "outputs/paper_artifacts/tables/within_seed_stability.csv",
+  "runs": [
+    {
+      "run_dir": "work/results/20260622T100054Z_gede_clear_within_baseline",
+      "seed": 42,
+      "split_report": {
+        "task": "within-dataset",
+        "test_domains": {
+          "BAWE": 609,
+          "argument-annotated-essays": 546,
+          "persuade": 113
+        },
+        "test_label_counts": {
+          "0": 183,
+          "1": 1085
+        },
+        "test_rows": 1268,
+        "train_domains": {
+          "BAWE": 2004,
+          "argument-annotated-essays": 1748,
+          "persuade": 366
+        },
+        "train_label_counts": {
+          "0": 593,
+          "1": 3525
+        },
+        "train_rows": 4118,
+        "validation_domains": {
+          "BAWE": 440,
+          "argument-annotated-essays": 425,
+          "persuade": 86
+        },
+        "validation_label_counts": {
+          "0": 137,
+          "1": 814
+        },
+        "validation_rows": 951
+      },
+      "started_at_utc": "20260622T100054Z",
+      "suffix": "gede_clear_within_baseline"
+    },
+    {
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed7_wordlr_stability",
+      "seed": 7,
+      "split_report": {
+        "task": "within-dataset",
+        "test_domains": {
+          "BAWE": 609,
+          "argument-annotated-essays": 538,
+          "persuade": 121
+        },
+        "test_label_counts": {
+          "0": 183,
+          "1": 1085
+        },
+        "test_rows": 1268,
+        "train_domains": {
+          "BAWE": 1999,
+          "argument-annotated-essays": 1755,
+          "persuade": 364
+        },
+        "train_label_counts": {
+          "0": 593,
+          "1": 3525
+        },
+        "train_rows": 4118,
+        "validation_domains": {
+          "BAWE": 445,
+          "argument-annotated-essays": 426,
+          "persuade": 80
+        },
+        "validation_label_counts": {
+          "0": 137,
+          "1": 814
+        },
+        "validation_rows": 951
+      },
+      "started_at_utc": "20260623T050821Z",
+      "suffix": "gede_clear_within_seed7_wordlr_stability"
+    },
+    {
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed13_wordlr_stability",
+      "seed": 13,
+      "split_report": {
+        "task": "within-dataset",
+        "test_domains": {
+          "BAWE": 614,
+          "argument-annotated-essays": 533,
+          "persuade": 121
+        },
+        "test_label_counts": {
+          "0": 183,
+          "1": 1085
+        },
+        "test_rows": 1268,
+        "train_domains": {
+          "BAWE": 1973,
+          "argument-annotated-essays": 1784,
+          "persuade": 361
+        },
+        "train_label_counts": {
+          "0": 593,
+          "1": 3525
+        },
+        "train_rows": 4118,
+        "validation_domains": {
+          "BAWE": 466,
+          "argument-annotated-essays": 402,
+          "persuade": 83
+        },
+        "validation_label_counts": {
+          "0": 137,
+          "1": 814
+        },
+        "validation_rows": 951
+      },
+      "started_at_utc": "20260623T050821Z",
+      "suffix": "gede_clear_within_seed13_wordlr_stability"
+    },
+    {
+      "run_dir": "work/results/20260623T050821Z_gede_clear_within_seed99_wordlr_stability",
+      "seed": 99,
+      "split_report": {
+        "task": "within-dataset",
+        "test_domains": {
+          "BAWE": 596,
+          "argument-annotated-essays": 578,
+          "persuade": 94
+        },
+        "test_label_counts": {
+          "0": 183,
+          "1": 1085
+        },
+        "test_rows": 1268,
+        "train_domains": {
+          "BAWE": 1980,
+          "argument-annotated-essays": 1746,
+          "persuade": 392
+        },
+        "train_label_counts": {
+          "0": 593,
+          "1": 3525
+        },
+        "train_rows": 4118,
+        "validation_domains": {
+          "BAWE": 477,
+          "argument-annotated-essays": 395,
+          "persuade": 79
+        },
+        "validation_label_counts": {
+          "0": 137,
+          "1": 814
+        },
+        "validation_rows": 951
+      },
+      "started_at_utc": "20260623T050821Z",
+      "suffix": "gede_clear_within_seed99_wordlr_stability"
+    }
+  ],
+  "summary_csv": "outputs/paper_artifacts/tables/within_seed_stability_summary.csv"
+}

@@ -1,0 +1,22 @@
+{
+  "comparisons": 15,
+  "completed": true,
+  "csv": "outputs/paper_artifacts/tables/near_duplicate_split_audit.csv",
+  "fail_threshold": 0.95,
+  "flagged_pairs_ge_0_95": 10,
+  "generated_at_utc": "2026-06-23T08:25:48.902698+00:00",
+  "markdown": "outputs/near_duplicate_split_audit.md",
+  "max_jaccard": 1.0,
+  "max_postings_per_shingle": 200,
+  "min_shingles": 4,
+  "notes": [
+    "Near-duplicate similarity uses exact Jaccard over hashed normalized word shingles.",
+    "Candidate generation ignores overly common shingles to keep the audit tractable.",
+    "No raw text is written; top-pair rows include row IDs, labels, domains, and hashes only.",
+    "This audit complements exact SHA-256 split leakage checks; it does not prove semantic independence."
+  ],
+  "shingle_size": 5,
+  "strict_passed": false,
+  "test_partition_pairs_ge_0_95": 1,
+  "top_pairs_csv": "outputs/paper_artifacts/tables/near_duplicate_split_top_pairs.csv"
+}

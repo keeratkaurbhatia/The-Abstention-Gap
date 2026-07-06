@@ -1,0 +1,5 @@
+model,grouping,contribution_level,n,mean_prob_ai,median_prob_ai,pct_predicted_ai,domain
+word_logreg,contribution_level,Improved-Human,1832,0.418363622828366,0.3337985757699241,0.4012008733624454,
+word_logreg,contribution_level,Rewrite-Human,1832,0.8373511937888687,0.9620470036911036,0.881004366812227,
+word_logreg,contribution_level,Humanize,1783,0.6867237392523939,0.8295666838582177,0.7190128996074032,
+word_logreg,contribution_level,Rewrite-LLM,1832,0.9935416002321524,0.9998788392932756,0.9956331877729258,

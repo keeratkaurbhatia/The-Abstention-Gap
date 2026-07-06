@@ -1,0 +1,89 @@
+{
+  "cli_tools": [
+    {
+      "available": true,
+      "name": "python",
+      "version": "Python 3.12.13"
+    },
+    {
+      "available": false,
+      "name": "pdflatex",
+      "version": null
+    },
+    {
+      "available": true,
+      "name": "git",
+      "version": "git version 2.50.1 (Apple Git-155)"
+    }
+  ],
+  "generated_at_utc": "2026-06-23T08:06:53.049449+00:00",
+  "notes": [
+    "This report records the local software environment used for the classical baseline pipeline.",
+    "Transformer baselines run separately in Colab and write their own Colab run manifest.",
+    "Missing pdflatex is expected locally; final PDF rendering is done in Overleaf or a TeX Live environment."
+  ],
+  "packages": [
+    {
+      "name": "numpy",
+      "status": "installed",
+      "version": "2.5.0"
+    },
+    {
+      "name": "pandas",
+      "status": "installed",
+      "version": "3.0.3"
+    },
+    {
+      "name": "scikit-learn",
+      "status": "installed",
+      "version": "1.9.0"
+    },
+    {
+      "name": "scipy",
+      "status": "installed",
+      "version": "1.18.0"
+    },
+    {
+      "name": "matplotlib",
+      "status": "installed",
+      "version": "3.11.0"
+    },
+    {
+      "name": "seaborn",
+      "status": "installed",
+      "version": "0.13.2"
+    },
+    {
+      "name": "pyyaml",
+      "status": "installed",
+      "version": "6.0.3"
+    },
+    {
+      "name": "joblib",
+      "status": "installed",
+      "version": "1.5.3"
+    },
+    {
+      "name": "requests",
+      "status": "installed",
+      "version": "2.34.2"
+    }
+  ],
+  "platform": {
+    "machine": "arm64",
+    "processor": "arm",
+    "release": "25.5.0",
+    "system": "Darwin"
+  },
+  "python": {
+    "executable_name": "python",
+    "implementation": "CPython",
+    "version": "3.12.13"
+  },
+  "requirements": {
+    "bytes": 123,
+    "path": "requirements.txt",
+    "sha256": "3e801bb9935360adcc05e10f054e1419968187b184ba9595166f138f28f727fe",
+    "status": "present"
+  }
+}

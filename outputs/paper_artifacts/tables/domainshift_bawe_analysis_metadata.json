@@ -1,0 +1,13 @@
+{
+  "data": "work/data/processed/gede_clear_human_vs_generated.csv",
+  "dataset_name": "GEDE-clear",
+  "n_bootstrap": 500,
+  "outputs": {
+    "bootstrap_ci": "outputs/paper_artifacts/tables/domainshift_bawe_bootstrap_ci.csv",
+    "error_slices": "outputs/paper_artifacts/tables/domainshift_bawe_error_slices.csv"
+  },
+  "prob_col": "prob_calibrated",
+  "run_dir": "work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention",
+  "seed": 42,
+  "threshold": 0.5
+}

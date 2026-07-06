@@ -1,0 +1,4 @@
+dataset,source_path,raw_rows,deduplicated_rows,human_rows,generated_rows,domain_count,empty_text_rows,duplicate_text_hashes,domains
+GEDE clear,work/data/processed/gede_clear_human_vs_generated.csv,6340,6337,913,5424,3,0,0,BAWE; argument-annotated-essays; persuade
+HC3,work/data/processed/hc3_all_flattened.csv,85431,79330,53086,26244,5,0,0,finance; medicine; open_qa; reddit_eli5; wiki_csai
+GEDE+HC3 combined,work/data/processed/gede_hc3_combined.csv,91771,85667,53999,31668,8,0,0,GEDE_BAWE; GEDE_argument-annotated-essays; GEDE_persuade; HC3_finance; HC3_medicine; HC3_open_qa; HC3_reddit_eli5; HC3_wiki_csai

@@ -1,0 +1,21 @@
+text,label,domain
+"This essay explains photosynthesis using classroom vocabulary and a personal example from a school garden.",human,essay
+"In my opinion, online classes help students save travel time but they also reduce direct interaction.",human,essay
+"The answer to the question is based on the experiment we performed during the chemistry lab.",human,essay
+"I learned that machine learning models need data cleaning before training because raw data has errors.",human,essay
+"The paragraph describes pollution in my city and suggests using public transport more often.",human,essay
+"This response reflects my understanding of cloud computing after reading the textbook chapter.",human,essay
+"The story shows that honesty is important because the main character accepts responsibility.",human,essay
+"My answer compares renewable energy sources and explains why solar power is useful in India.",human,essay
+"The conclusion is that teamwork improves project quality when every student contributes clearly.",human,essay
+"The assignment discusses cyber safety and says that strong passwords can reduce account misuse.",human,essay
+"Photosynthesis is a biological process by which plants convert light energy into chemical energy through chlorophyll-mediated reactions.",ai,essay
+"Online education presents a multifaceted pedagogical paradigm that optimizes accessibility while introducing challenges in learner engagement.",ai,essay
+"The experimental observation indicates that chemical reactions can be interpreted through systematic measurement and controlled comparison.",ai,essay
+"Machine learning pipelines require preprocessing, feature extraction, model optimization, and evaluation to ensure robust predictive performance.",ai,essay
+"Urban pollution can be mitigated through integrated transportation planning, regulatory enforcement, and sustainable civic participation.",ai,essay
+"Cloud computing enables scalable resource allocation by virtualizing infrastructure and delivering services through network-based platforms.",ai,essay
+"The narrative demonstrates ethical accountability by positioning honesty as a central mechanism for character development.",ai,essay
+"Renewable energy systems, particularly solar technologies, offer a sustainable pathway for addressing India's growing electricity demand.",ai,essay
+"Collaborative work improves project outcomes by distributing responsibilities, combining diverse skills, and strengthening peer accountability.",ai,essay
+"Cybersecurity awareness reduces digital risk by encouraging strong authentication practices and responsible online behavior.",ai,essay

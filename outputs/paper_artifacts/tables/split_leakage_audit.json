@@ -1,0 +1,233 @@
+{
+  "checks": [
+    {
+      "check": "train_row_count",
+      "expected": 4118,
+      "observed": 4118,
+      "passed": true,
+      "setting": "Within-GEDE"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "Within-GEDE"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 1268,
+      "observed": 1268,
+      "passed": true,
+      "setting": "Within-GEDE"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 4118,
+      "observed": 4118,
+      "passed": true,
+      "setting": "Within-GEDE seed 7"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "Within-GEDE seed 7"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 1268,
+      "observed": 1268,
+      "passed": true,
+      "setting": "Within-GEDE seed 7"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 4118,
+      "observed": 4118,
+      "passed": true,
+      "setting": "Within-GEDE seed 13"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "Within-GEDE seed 13"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 1268,
+      "observed": 1268,
+      "passed": true,
+      "setting": "Within-GEDE seed 13"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 4118,
+      "observed": 4118,
+      "passed": true,
+      "setting": "Within-GEDE seed 99"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "Within-GEDE seed 99"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 1268,
+      "observed": 1268,
+      "passed": true,
+      "setting": "Within-GEDE seed 99"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 2791,
+      "observed": 2791,
+      "passed": true,
+      "setting": "Held-out BAWE"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 493,
+      "observed": 493,
+      "passed": true,
+      "setting": "Held-out BAWE"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 3053,
+      "observed": 3053,
+      "passed": true,
+      "setting": "Held-out BAWE"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 3075,
+      "observed": 3075,
+      "passed": true,
+      "setting": "Held-out argument-annotated-essays"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 543,
+      "observed": 543,
+      "passed": true,
+      "setting": "Held-out argument-annotated-essays"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 2719,
+      "observed": 2719,
+      "passed": true,
+      "setting": "Held-out argument-annotated-essays"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 4906,
+      "observed": 4906,
+      "passed": true,
+      "setting": "Held-out persuade"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 866,
+      "observed": 866,
+      "passed": true,
+      "setting": "Held-out persuade"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 565,
+      "observed": 565,
+      "passed": true,
+      "setting": "Held-out persuade"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 5386,
+      "observed": 5386,
+      "passed": true,
+      "setting": "GEDE -> HC3"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "GEDE -> HC3"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 79330,
+      "observed": 79330,
+      "passed": true,
+      "setting": "GEDE -> HC3"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 67430,
+      "observed": 67430,
+      "passed": true,
+      "setting": "HC3 -> GEDE"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 11900,
+      "observed": 11900,
+      "passed": true,
+      "setting": "HC3 -> GEDE"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 6337,
+      "observed": 6337,
+      "passed": true,
+      "setting": "HC3 -> GEDE"
+    },
+    {
+      "check": "train_row_count",
+      "expected": 4118,
+      "observed": 4118,
+      "passed": true,
+      "setting": "Mixed holdout"
+    },
+    {
+      "check": "validation_row_count",
+      "expected": 951,
+      "observed": 951,
+      "passed": true,
+      "setting": "Mixed holdout"
+    },
+    {
+      "check": "test_row_count",
+      "expected": 1268,
+      "observed": 1268,
+      "passed": true,
+      "setting": "Mixed holdout"
+    },
+    {
+      "check": "holdout_row_count",
+      "expected": 7279,
+      "observed": 7279,
+      "passed": true,
+      "setting": "Mixed holdout"
+    }
+  ],
+  "comparisons": 33,
+  "csv": "outputs/paper_artifacts/tables/split_leakage_audit.csv",
+  "generated_at_utc": "2026-06-23T08:08:44.721439+00:00",
+  "markdown": "outputs/split_leakage_audit.md",
+  "max_overlap_count": 0,
+  "notes": [
+    "This audit reconstructs saved splits from metadata and source files.",
+    "Overlap is computed on normalized SHA-256 text hashes, not raw text.",
+    "A zero overlap count means no exact normalized text appears in both compared partitions."
+  ],
+  "passed": true,
+  "runs_checked": 10
+}

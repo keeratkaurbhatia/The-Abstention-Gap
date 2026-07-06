@@ -1,0 +1,16 @@
+setting,run_dir,left_partition,right_partition,left_rows,right_rows,candidate_pairs_scored,max_jaccard,pairs_ge_0_80,pairs_ge_0_90,pairs_ge_0_95,passed
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,train,validation,4118,951,0,0.0,0,0,0,True
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,train,test,4118,1268,1,0.9606299212598425,1,1,1,False
+Within-GEDE,work/results/20260622T100054Z_gede_clear_within_baseline,validation,test,951,1268,0,0.0,0,0,0,True
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,train,validation,2791,493,0,0.0,0,0,0,True
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,train,test,2791,3053,0,0.0,0,0,0,True
+Held-out BAWE,work/results/20260622T100432Z_gede_domainshift_test_bawe_extended_abstention,validation,test,493,3053,0,0.0,0,0,0,True
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,train,validation,5386,951,1,0.9606299212598425,1,1,1,False
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,train,test,5386,79330,0,0.0,0,0,0,True
+GEDE -> HC3,work/results/20260622T103321Z_cross_train_gede_test_hc3,validation,test,951,79330,0,0.0,0,0,0,True
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,train,validation,67430,11900,53,1.0,9,8,8,False
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,train,test,67430,6337,0,0.0,0,0,0,True
+HC3 -> GEDE,work/results/20260622T103532Z_cross_train_hc3_test_gede,validation,test,11900,6337,0,0.0,0,0,0,True
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,train,holdout,4118,7279,59,0.7134328358208956,0,0,0,True
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,validation,holdout,951,7279,18,0.6121673003802282,0,0,0,True
+Mixed holdout,work/results/20260622T100315Z_gede_mixed_holdout_scores,test,holdout,1268,7279,14,0.6694444444444444,0,0,0,True
