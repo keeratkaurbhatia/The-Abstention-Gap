@@ -6,6 +6,32 @@ __pycache__/
 outputs/colab_package/
 outputs/submission_package/
 outputs/paper_artifacts/distilbert_outputs_extracted/
+
+# Personal manuscript and submission-planning material. Keep local copies out
+# of public commits; share finalized publication material through its own repo.
+outputs/manuscript_draft_ieee.tex
+outputs/manuscript_scaffold.md
+outputs/manuscript_preflight_report.*
+outputs/authorship_and_submission_checklist.md
+outputs/faculty_*.md
+outputs/submission_readiness_plan.md
+outputs/travel_handoff_checklist.md
+outputs/venue_*.md
+outputs/current_quality_gate.md
+outputs/cross_dataset_evidence_update.md
+outputs/statistical_evidence_update.md
+outputs/reproducibility_appendix.md
+
+# Generated local audits can contain absolute workspace paths or manuscript
+# references. The source data and code remain available for local generation.
+outputs/claim_verification_report.json
+outputs/evidence_manifest.json
+outputs/quality_gate_run_report.json
+outputs/software_environment_report.*
+outputs/submission_package_audit.json
+outputs/release_package_audit.json
+outputs/paper_artifacts/distilbert_import_manifest.json
+
 work/.matplotlib/
 work/external/
 work/smoke_transformer/

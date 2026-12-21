@@ -953,9 +953,6 @@ Selected local runtime summary:
 - `figures/reliability_within_word_logreg.png`
 - `figures/reliability_bawe_shift_word_logreg.png`
 
-## Not Done Yet
-
-- Venue framing is not finalized.
 """
     path.write_text(text, encoding="utf-8")
 

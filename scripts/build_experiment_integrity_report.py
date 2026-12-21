@@ -62,7 +62,6 @@ def main() -> None:
     mixed_row, mixed_checks = inspect_mixed_holdout(root)
     run_rows.append(mixed_row)
     checks.extend(mixed_checks)
-    checks.extend(inspect_claim_and_audit_reports(root))
 
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -305,28 +304,6 @@ def inspect_mixed_holdout(root: Path) -> tuple[dict, list[Check]]:
     return row, checks
 
 
-def inspect_claim_and_audit_reports(root: Path) -> list[Check]:
-    checks = []
-    for category, rel_path in [
-        ("claim verification", "outputs/claim_verification_report.json"),
-        ("submission audit", "outputs/submission_package_audit.json"),
-    ]:
-        path = root / rel_path
-        if not path.exists():
-            checks.append(Check(category, rel_path, "fail", "missing"))
-            continue
-        report = json.loads(path.read_text(encoding="utf-8"))
-        checks.append(
-            Check(
-                category,
-                rel_path,
-                "pass" if report.get("passed") else "fail",
-                f"passed={report.get('passed')}",
-            )
-        )
-    return checks
-
-
 def find_latest_run(results_root: Path, suffix: str) -> Path:
     matches = sorted(
         path
@@ -346,9 +323,9 @@ def render_markdown(report: dict) -> str:
         "",
         f"Status: {'PASS' if report['passed'] else 'FAIL'}",
         "",
-        "This report is generated from local validation reports, run metadata,",
-        "metrics files, prediction files, and submission audit outputs. It is meant",
-        "to make experimental hygiene visible for paper review.",
+        "This report is generated from dataset validation reports, run metadata,",
+        "metrics files, and prediction files. It summarizes the integrity checks",
+        "applied to the saved experiment evidence.",
         "",
         "## Dataset Validation",
         "",
@@ -401,7 +378,7 @@ def render_markdown(report: dict) -> str:
             "## Integrity Boundaries",
             "",
             "- Transformer metrics are included only after a real Colab output zip is imported and validated.",
-            "- It checks row-count consistency, duplicate cleanup, prediction file consistency, and passing claim/audit reports.",
+            "- It checks row-count consistency, duplicate cleanup, and prediction file consistency.",
             "- It does not claim deployment readiness or novelty beyond the measured evidence.",
         ]
     )

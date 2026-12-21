@@ -160,7 +160,3 @@ The real Colab transformer baseline has been imported and validated against the 
 - `figures/mixed_contribution_ai_probability.png`
 - `figures/reliability_within_word_logreg.png`
 - `figures/reliability_bawe_shift_word_logreg.png`
-
-## Not Done Yet
-
-- Venue framing is not finalized.

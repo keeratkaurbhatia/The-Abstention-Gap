@@ -194,7 +194,7 @@ def render_markdown(summary: pd.DataFrame) -> str:
             "",
             "- These are not recommended deployment thresholds; they expose the coverage-risk tradeoff.",
             "- On GEDE -> HC3, low false-positive operating points still retain very high false-negative rates.",
-            "- Use the full `abstention.csv` files when a target venue asks for more threshold detail.",
+            "- Use the full `abstention.csv` files for additional threshold detail.",
         ]
     )
     return "\n".join(lines) + "\n"
