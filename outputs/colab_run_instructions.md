@@ -26,11 +26,8 @@ Convenience package:
 The CSV is local data and may be large. Do not redistribute it publicly.
 The package zip intentionally does not include the CSV.
 
-The exact local CSV path in this workspace is:
-
-```text
-/Users/kekaur/Documents/Codex/2026-06-22/ne/work/data/processed/gede_hc3_combined.csv
-```
+Use the path to `work/data/processed/gede_hc3_combined.csv` in your local
+checkout when a local path is requested.
 
 ## Colab Setup
 
@@ -111,11 +108,7 @@ local dataset manifest.
 
 ## Local Import Command
 
-After Colab downloads `distilbert_outputs.zip`, place it in this workspace root:
-
-```text
-/Users/kekaur/Documents/Codex/2026-06-22/ne/distilbert_outputs.zip
-```
+After Colab downloads `distilbert_outputs.zip`, place it in the repository root.
 
 Then rerun the full gate with the real zip:
 
@@ -134,5 +127,5 @@ PYTHONPATH=src .venv/bin/python scripts/import_transformer_results.py \
   --force
 ```
 
-The full gate is preferred because it rebuilds the tables, evidence manifest,
-submission package, and audits after importing the transformer metrics.
+The full gate is preferred because it rebuilds the research tables and audits
+after importing the transformer metrics.

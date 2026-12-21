@@ -55,16 +55,6 @@ or a later documented experiment script and saved under `work/results/`.
 Smoke tests and toy data are allowed only to verify code execution. They must
 not be reported as research results.
 
-## User Loop
-
-The user is needed for:
-
-- confirming the topic before full experiment execution;
-- downloading datasets if automated access is blocked;
-- running a Colab notebook if transformer training is needed;
-- obtaining faculty consent/sign-off for title and final manuscript;
-- providing target conference template and submission constraints.
-
 ## Stop or Pivot Gates
 
 - If education-focused datasets cannot be accessed quickly, use HC3/RAID subsets
@@ -73,5 +63,5 @@ The user is needed for:
   false-positive control, abstention, and domain shift.
 - If transformer runs are slow, keep the paper classical-model centered and use
   the transformer only as optional comparison.
-- If no credible IEEE/Springer/Scopus venue fits the final scope, pause before
-  writing and retarget.
+- Venue selection and submission formatting are outside the scope of this
+  research repository.

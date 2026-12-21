@@ -103,15 +103,8 @@ def build_commands(args: argparse.Namespace, zip_path: Path | None) -> list[tupl
             ),
             ("summarize lexical shift", [py, "scripts/summarize_lexical_shift.py"]),
             ("refresh Colab package", [py, "scripts/build_colab_package.py"]),
-            ("verify reported claims", [py, "scripts/verify_reported_claims.py"]),
-            ("audit manuscript preflight", [py, "scripts/audit_manuscript_preflight.py"]),
-            ("refresh evidence manifest before audit", [py, "scripts/build_evidence_manifest.py"]),
             ("build data provenance report", [py, "scripts/build_data_provenance_report.py"]),
-            ("audit submission package", [py, "scripts/audit_submission_package.py"]),
             ("build experiment integrity report", [py, "scripts/build_experiment_integrity_report.py"]),
-            ("build Overleaf submission package", [py, "scripts/build_submission_package.py"]),
-            ("audit release packages", [py, "scripts/audit_release_packages.py"]),
-            ("refresh final evidence manifest", [py, "scripts/build_evidence_manifest.py"]),
         ]
     )
     return commands

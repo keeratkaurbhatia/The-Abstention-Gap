@@ -1,64 +1,156 @@
-# AI-Generated Student Writing Detection
+# The Abstention Gap
 
-Research scaffold for an empirical paper on calibration-aware detection of
-AI-generated student-style writing. This is not a review-paper project. The
-current workspace contains real GEDE and HC3-derived experiment outputs under
-`work/results/` and paper-facing artifacts under `outputs/`.
+### A detector can be right most of the time and still get the thing that matters wrong.
 
-## Research Target
+Picture a teacher reviewing 100 human-written essays from a writing domain the
+detector did not train on. In this project’s held-out BAWE evaluation, a
+word-based model would flag about **29 of those 100 essays** as AI-written.
+Its F1 score was still **0.976**.
 
-Working title:
+That is the gap this project studies: a strong-looking score can sit beside a
+serious risk for the people on the receiving end of a mistake.
 
-> When Should AI-Generated Text Detectors Abstain? A Calibration- and
-> Shift-Aware Study of Educational Writing Detection
+![High F1 can hide a high false-positive rate under domain shift](outputs/paper_artifacts/figures/domain_shift_f1_fpr.png)
 
-Core idea: evaluate AI-generated text detectors not only by accuracy/F1, but
-also by false-positive risk, calibration quality, abstention behavior,
-cross-domain robustness, cross-dataset transfer, and mixed-contribution writing.
+## Maybe the detector should pause
 
-The current strongest claim is intentionally conservative: high aggregate
-performance can hide education-relevant false-positive risk and poor transfer.
-Do not claim universal detector reliability from these experiments.
+Instead of forcing a yes-or-no answer every time, a detector can abstain when
+it is unsure. That sounds simple, but every cautious system has a tradeoff:
+fewer decisions can mean fewer false alarms, while more cases are left
+unclassified.
 
-## Data Schema
+On that same BAWE test set, a strict confidence cutoff brought the measured
+false-positive rate down to zero. The detector still made a decision on about
+67 out of every 100 examples. Those are results from one saved evaluation, not
+a promise about future writing.
 
-Place real datasets under `work/data/raw/` or `work/data/processed/`.
+![Abstaining can lower false positives while reducing coverage](outputs/paper_artifacts/figures/bawe_abstention_tradeoff.png)
 
-The experiment scripts expect a CSV or Parquet file with at least:
+Confidence itself deserves a check. Think of it like a weather forecast: if a
+model says “80% likely AI” many times, roughly 80% of those cases should be AI
+for that confidence to mean what it says. The reliability plot below shows the
+held-out BAWE model often gave higher AI probabilities than the observed AI
+share in those confidence bins.
 
-| column | meaning |
+![Calibration on held-out BAWE writing](outputs/paper_artifacts/figures/reliability_bawe_shift_word_logreg.png)
+
+## One more test: change the dataset
+
+A model may learn patterns that work in one collection of writing and falter
+in another. So the project tests both directions: train on GEDE and evaluate
+on HC3, then train on HC3 and evaluate on GEDE. Performance changes sharply
+with the direction of transfer.
+
+![Model performance changes across dataset directions](outputs/paper_artifacts/figures/cross_dataset_transfer_f1_fpr.png)
+
+And writing is not always simply “human” or “AI.” Some examples have been
+edited, rewritten, or humanized with different levels of AI involvement. The
+project scores those mixed-contribution examples as a gray area instead of
+pretending they have a clean binary answer.
+
+![Detector scores across mixed-contribution levels](outputs/paper_artifacts/figures/mixed_contribution_ai_probability.png)
+
+## The research question
+
+**When should an AI-writing detector make a call, and when should it abstain?**
+
+To explore that, the project compares a set of text classifiers across GEDE
+and HC3. It looks beyond one headline score and asks:
+
+- How often does a model incorrectly flag human writing?
+- Do its confidence scores mean what they appear to mean?
+- How much risk can abstention reduce, and how much coverage does it cost?
+- What changes when the writing domain or dataset changes?
+- How do scores behave on mixed human and AI contributions?
+
+These experiments are research evidence about the included datasets and saved
+runs. They do not show that a detector can establish who wrote a student’s
+work.
+
+## From writing to evidence
+
+Here is the experiment in one pass. The validation split helps tune confidence;
+the test split is where the reported results are measured.
+
+```mermaid
+flowchart LR
+    A[GEDE and HC3 writing] --> B[Prepare, validate, deduplicate]
+    B --> C[Train / validation / test splits]
+    C --> D[Train text classifiers]
+    D --> E[Calibrate confidence on validation data]
+    E --> F[Evaluate on test data]
+    F --> G[Metrics and error slices]
+    F --> H[Abstention and coverage curves]
+    G --> I[Result tables and figures]
+    H --> I
+```
+
+The code mirrors that path. `run_experiment.py` coordinates the library,
+stores each run, and the summary scripts turn saved results into the figures
+and tables shown above.
+
+```mermaid
+flowchart TD
+    subgraph CORE["Core library: src/aigendetect"]
+        A[data.py<br/>validation, deduplication, splits]
+        B[features.py and models.py<br/>TF-IDF and writing-style features]
+        C[calibration.py<br/>sigmoid / isotonic]
+        D[metrics.py<br/>classification and abstention]
+        A --> B --> C --> D
+    end
+    E[scripts/run_experiment.py] --> A
+    E --> B
+    E --> C
+    E --> D
+    D --> F[work/results/<br/>metadata, metrics, predictions]
+    F --> G[summary and audit scripts]
+    G --> H[outputs/paper_artifacts/<br/>tables and figures]
+```
+
+### Models in the comparison
+
+- Word TF-IDF logistic regression
+- Character TF-IDF logistic regression
+- A hybrid TF-IDF and stylometric model
+- Complement Naive Bayes
+- An imported DistilBERT baseline
+
+The HC3 DistilBERT Colab runs are sampled or capped. They are not full-corpus
+transformer results.
+
+### What the measurements mean
+
+| Measure | Plain-language meaning |
 | --- | --- |
-| `text` | the student/human/AI answer text |
-| `label` | `0`/`human` for human text, `1`/`ai`/`generated` for AI text |
-| `domain` | optional but strongly recommended, e.g. `essay`, `qa`, `science` |
+| F1 | A balance between catching AI examples and avoiding incorrect AI labels |
+| False-positive rate | How often human examples are incorrectly flagged |
+| Calibration | Whether confidence matches how often predictions are correct |
+| Coverage | How many examples receive a decision when abstention is allowed |
+| Domain shift | How model behavior changes on a different kind of writing |
 
-No paper metric should be reported from synthetic or smoke-test data.
+## Take it for a spin
 
-## Install
+The repository includes code and derived results. It does not include the raw
+GEDE/HC3 datasets or the full experiment runs. Obtain the datasets under their
+applicable terms, prepare local files under `work/`, and run the experiments
+before rebuilding the complete reports. The checked-in smoke-test CSV is only
+for code checks; it is not research evidence.
+
+Set up Python dependencies:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+python -m venv .venv
+# Activate .venv using the command for your shell, then:
+python -m pip install -r requirements.txt
 ```
 
-## Validate A Dataset
-
-```bash
-python scripts/validate_dataset.py \
-  --data work/data/processed/your_dataset.csv \
-  --text-col text \
-  --label-col label \
-  --domain-col domain \
-  --out work/results/dataset_validation.json
-```
-
-## Run A Baseline Experiment
+For a single run, provide a CSV with `text` and `label` columns. Add a `domain`
+column when you want to run domain-shift experiments.
 
 ```bash
 python scripts/run_experiment.py \
-  --name first_real_run \
-  --data work/data/processed/your_dataset.csv \
+  --name my_run \
+  --data work/data/processed/my_dataset.csv \
   --text-col text \
   --label-col label \
   --domain-col domain \
@@ -66,103 +158,38 @@ python scripts/run_experiment.py \
   --outdir work/results
 ```
 
-Domain-shift run:
+Each run writes metadata, metrics, abstention curves, and prediction files to
+a timestamped directory under `work/results/`. Once the expected experiment
+runs are present, regenerate the research summaries and audits with:
 
 ```bash
-python scripts/run_experiment.py \
-  --name train_essay_test_qa \
-  --data work/data/processed/your_dataset.csv \
-  --text-col text \
-  --label-col label \
-  --domain-col domain \
-  --task domain-shift \
-  --train-domain essay \
-  --test-domain qa \
-  --models word_logreg char_logreg hybrid_logreg \
-  --outdir work/results
+python scripts/run_quality_gate.py
 ```
 
-## Output Files
+The gate does not download datasets or fill in missing experiment results. It
+writes its local run report to `outputs/quality_gate_run_report.json`.
 
-Each run creates a timestamped folder under `work/results/` with:
+## Explore the project
 
-- `metadata.json`: run settings, split sizes, deduplication report
-- `metrics.csv`: raw and calibrated model metrics
-- `abstention.csv`: coverage/abstention tradeoffs
-- `predictions_<model>.csv`: non-text prediction audit trail
+- [Detailed results, tables, and figures](outputs/paper_artifacts/paper_artifacts_summary.md)
+- [Data provenance and redistribution notes](outputs/data_provenance_report.md)
+- [Experiment integrity report](outputs/experiment_integrity_report.md)
+- [Research questions and evidence policy](docs/research_plan.md)
 
-## Regenerate Paper Artifacts
+## License
 
-Recommended full quality gate:
+The original project code, README, and research documentation are licensed
+under the [MIT License](LICENSE). Some files under `outputs/` are derived from
+third-party datasets; the MIT license does not override those datasets’ terms.
+See the [data provenance notes](outputs/data_provenance_report.md) before
+redistributing derived artifacts. Third-party dependencies keep their own
+licenses.
 
-```bash
-PYTHONPATH=src python scripts/run_quality_gate.py
-```
-
-If you have a real Colab `distilbert_outputs.zip`, import it as part of the
-same gate:
-
-```bash
-PYTHONPATH=src python scripts/run_quality_gate.py \
-  --distilbert-zip distilbert_outputs.zip \
-  --force-import
-```
-
-The runner writes:
-
-```text
-outputs/quality_gate_run_report.json
-```
-
-Individual commands, useful for debugging a specific step:
-
-```bash
-PYTHONPATH=src python scripts/make_paper_artifacts.py
-PYTHONPATH=src python scripts/verify_reported_claims.py
-PYTHONPATH=src python scripts/audit_submission_package.py
-PYTHONPATH=src python scripts/build_submission_package.py
-PYTHONPATH=src python scripts/build_evidence_manifest.py
-```
-
-Primary user-facing files:
-
-- `outputs/paper_artifacts/paper_artifacts_summary.md`
-- `outputs/paper_artifacts/tables/`
-- `outputs/paper_artifacts/figures/`
-- `outputs/paper_artifacts/tables/calibration_summary.csv`
-- `outputs/slice_risk_summary.md`
-- `outputs/abstention_operating_points.md`
-- `outputs/trivial_baseline_comparison.md`
-- `outputs/manuscript_draft_ieee.tex`
-- `outputs/references.bib`
-- `outputs/claim_verification_report.json`
-- `outputs/manuscript_preflight_report.md`
-- `outputs/submission_package_audit.json`
-- `outputs/experiment_integrity_report.md`
-- `outputs/data_provenance_report.md`
-- `outputs/release_package_audit.json`
-- `outputs/submission_package/`
-- `outputs/submission_package.zip`
-- `outputs/evidence_manifest.json`
-- `outputs/quality_gate_run_report.json`
-- `outputs/submission_readiness_plan.md`
-- `outputs/authorship_and_submission_checklist.md`
-
-## Transformer Baseline Status
-
-The local implementation now includes an imported and validated DistilBERT
-Colab baseline. The remaining submission work is venue-specific formatting,
-author/affiliation replacement, final PDF rendering, and similarity/format
-checks. See:
-
-- `outputs/colab_run_instructions.md`
-- `outputs/colab_distilbert_baseline.py`
-- `outputs/colab_distilbert_baseline.ipynb`
-- `outputs/colab_package.zip`
-- `outputs/distilbert_colab_summary.md`
-
-Build or refresh the Colab package with:
-
-```bash
-PYTHONPATH=src python scripts/build_colab_package.py
-```
+| Folder | Contents |
+| --- | --- |
+| `src/aigendetect/` | Data handling, features, models, calibration, and metrics |
+| `scripts/` | Dataset preparation, experiments, summaries, and audits |
+| `configs/` | Example local configuration |
+| `docs/` | Research plan and evidence policy |
+| `outputs/` | Derived results, figures, tables, and reports |
+| `work/` | Local datasets and runs; mostly git-ignored |

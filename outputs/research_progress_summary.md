@@ -1,142 +1,43 @@
-# Research Progress Summary
+# Project Status
 
-Date: 2026-06-22
+The experiment and analysis artifact set is complete. The quality gate passed
+on 2026-06-23, including leakage checks and artifact generation. Publication
+drafts and submission planning are maintained separately from this repository.
 
-## Current Topic
+## Study
 
-**When Should AI-Generated Text Detectors Abstain? A Calibration-Aware Study in Educational Writing**
+**When Should AI-Generated Text Detectors Abstain? A Calibration- and
+Shift-Aware Study of Educational Writing Detection**
 
-This is an empirical AI/ML paper, not a review paper.
+This empirical study evaluates classical text classifiers and an imported
+DistilBERT baseline on GEDE and HC3 evidence. It covers calibration,
+false-positive risk, abstention, held-out domains, cross-dataset transfer, and
+mixed-contribution writing.
 
-## Implementation Status
+## Main Finding
 
-Built a reproducible experiment scaffold with:
+High aggregate performance can hide education-relevant false-positive risk
+under domain shift. Abstention can reduce that risk, but only by lowering
+coverage. Cross-dataset transfer is uneven, and mixed human/AI contributions
+do not fit a simple authorship decision. These results support cautious risk
+analysis; they do not establish detector scores as proof of authorship or as a
+basis for automatic accusations.
 
-- GEDE dataset preparation from the authors' SQLite database.
-- Official AAE import completed to fill missing human essays.
-- Duplicate/empty-text validation.
-- Word TF-IDF, character TF-IDF, hybrid TF-IDF + stylometric, and Naive Bayes baselines.
-- Validation-set sigmoid calibration.
-- Accuracy, precision, recall, F1, ROC-AUC, Brier score, ECE, false-positive rate, and abstention curves.
-- Mixed-contribution holdout scoring without forcing ambiguous labels.
+## Evidence Snapshot
 
-## Real Dataset Used
+- GEDE clear: 6,337 deduplicated rows; HC3: 79,330; combined: 85,667.
+- Held-out BAWE word-logistic-regression F1 is 0.9759 while its false-positive
+  rate is 0.2847.
+- On held-out BAWE, a 0.99 confidence threshold gives 0.6695 coverage and a
+  0.0000 false-positive rate in the saved run.
+- GEDE-to-HC3 transfer is weak for the word-logistic-regression baseline
+  (F1 0.2183). HC3-to-GEDE transfer is stronger for Complement Naive Bayes
+  (F1 0.9241), with a 0.0679 false-positive rate.
+- The DistilBERT results use sampled/capped Colab runs for HC3 settings; they
+  are not full-corpus replacements.
 
-Primary dataset: GEDE, exported from:
-
-`work/external/gede/database/database.db`
-
-Clean binary dataset:
-
-`work/data/processed/gede_clear_human_vs_generated.csv`
-
-Validation report:
-
-`work/results/gede_clear_validation.json`
-
-After deduplication:
-
-- Rows: 6,337
-- Human: 913
-- Generated: 5,424
-- Empty texts: 0
-- Exact duplicates removed: 3
-- Domains: BAWE, argument-annotated-essays, persuade
-
-## Initial Measured Results
-
-These are actual script outputs, not estimated or fabricated metrics.
-
-### Within-Dataset Baseline
-
-Run directory:
-
-`work/results/20260622T100054Z_gede_clear_within_baseline`
-
-Best simple baseline by balanced usefulness:
-
-`word_logreg`, calibrated sigmoid:
-
-- Accuracy: 0.9905
-- F1: 0.9945
-- ROC-AUC: 0.9996
-- Brier score: 0.0068
-- ECE-10: 0.0086
-- False-positive rate: 0.0492
-
-Abstention on the same run:
-
-- At confidence >= 0.80: coverage 0.9708, false-positive rate 0.0064
-- At confidence >= 0.95: coverage 0.9377, false-positive rate 0.0000
-
-Interpretation: abstention can sharply reduce false positives in the within-dataset setting.
-
-### Domain-Shift Results
-
-Leave-one-dataset-out results show why this paper is more research-worthy than a plain accuracy paper.
-
-`word_logreg`, calibrated sigmoid:
-
-| Held-out test domain | Accuracy | F1 | ROC-AUC | False-positive rate |
-| --- | ---: | ---: | ---: | ---: |
-| BAWE | 0.9577 | 0.9759 | 0.9964 | 0.2847 |
-| argument-annotated-essays | 0.9941 | 0.9965 | 0.9997 | 0.0125 |
-| persuade | 0.9593 | 0.9760 | 0.9989 | 0.0000 |
-
-Important finding: even when F1 and ROC-AUC stay high, false-positive risk can become unacceptable under domain shift, especially on BAWE.
-
-Extended abstention on held-out BAWE:
-
-- Confidence >= 0.95: coverage 0.8457, false-positive rate 0.0612
-- Confidence >= 0.97: coverage 0.8094, false-positive rate 0.0411
-- Confidence >= 0.99: coverage 0.6695, false-positive rate 0.0000
-
-Interpretation: stricter abstention can control false positives, but at a large coverage cost.
-
-### Mixed-Contribution Holdout
-
-Run directory:
-
-`work/results/20260622T100315Z_gede_mixed_holdout_scores`
-
-These rows are not treated as ordinary ground-truth binary labels. They are scored to study detector behavior on gray-zone student/LLM collaboration.
-
-`word_logreg`, calibrated sigmoid:
-
-| Contribution level | Rows | Mean AI probability | Percent predicted AI |
-| --- | ---: | ---: | ---: |
-| Improved-Human | 1,832 | 0.4184 | 0.4012 |
-| Rewrite-Human | 1,832 | 0.8374 | 0.8810 |
-| Humanize | 1,783 | 0.6867 | 0.7190 |
-| Rewrite-LLM | 1,832 | 0.9935 | 0.9956 |
-
-Interpretation: contribution level matters a lot. This supports a paper angle around uncertainty, false-positive risk, and abstention rather than direct accusation.
-
-## Current Research Verdict
-
-This topic passes the quality gate.
-
-The strongest paper claim is not "we detect AI text with high accuracy." The stronger claim is:
-
-> High aggregate detector performance hides education-relevant risk: false-positive rates can increase under domain shift, and abstention reduces risk only by sacrificing coverage.
-
-## Next Steps
-
-1. Add a stronger transformer baseline in Colab or local CPU-limited mode.
-2. Add plots:
-   - reliability diagrams
-   - abstention vs false-positive rate
-   - domain-shift comparison bars
-   - mixed-contribution probability distributions
-3. Add a second dataset such as HC3 or RAID subset if access is practical.
-4. Decide target venue category: IEEE, Springer, or Scopus-indexed conference.
-5. Draft paper outline after confirming the venue/page limit.
-
-## Where User Input Is Needed
-
-Immediate questions:
-
-1. Are you okay with GEDE's non-commercial Creative Commons dataset license for university research?
-2. Do you want us to keep this as an education/NLP paper, or frame it as broader trustworthy AI?
-3. Should we prioritize IEEE or Springer first?
-
+Consult the generated [paper artifact summary](paper_artifacts/paper_artifacts_summary.md)
+for detailed tables, figures, and source runs. The [experiment integrity
+report](experiment_integrity_report.md) and [data provenance
+report](data_provenance_report.md) record validation boundaries and dataset
+handling.
